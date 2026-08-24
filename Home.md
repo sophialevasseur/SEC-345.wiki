@@ -2,18 +2,19 @@
 ## Weekly Topics
 | Week | Topic | 
 | - | - |
-| 0️⃣1️⃣ | - |
-| 0️⃣2️⃣ | - |
-| 0️⃣3️⃣ | - |
-| 0️⃣4️⃣  | - |
-| 0️⃣5️⃣  | - |
-| 0️⃣6️⃣  | - |
-| 0️⃣7️⃣  | - |
-| 0️⃣8️⃣  | - |
-| 0️⃣9️⃣  | - |
-| 1️⃣0️⃣  | - |
-| 1️⃣1️⃣ | - |
-| 1️⃣2️⃣ | - |
-| 1️⃣3️⃣  | - |
-| 1️⃣4️⃣  | - |
-| 1️⃣5️⃣  | - |
+| 0️⃣1️⃣ | Introduction to Information Assurance |
+| 0️⃣2️⃣ | Impact of Cybersecurity |
+| 0️⃣3️⃣ | Decision Quality & Bias |
+| 0️⃣4️⃣  | Risk Management |
+| 0️⃣5️⃣  | Risk Assessment & Treatment |
+| 0️⃣6️⃣  | Security Frameworks & Regulatory Controls |
+| 0️⃣7️⃣  | Midterms |
+| 0️⃣8️⃣  | Indigenous Peoples Day - No Class |
+| 0️⃣9️⃣  | Cybersecurity Controls Assessments |
+| 1️⃣0️⃣  | Controls Assessments Remediation |
+| 1️⃣1️⃣ | Security and Artificial Intelligence |
+| 1️⃣2️⃣ | Incident Response Introduction |
+| 1️⃣3️⃣  | Incident Response Tabletops |
+| 1️⃣4️⃣  | Thanksgiving - No Class |
+| 1️⃣5️⃣  | Finals |
+| 1️⃣6️⃣  | Finals |
