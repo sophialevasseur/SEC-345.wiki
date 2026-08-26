@@ -1,3 +1,4 @@
+### [Module 1](https://github.com/sophialevasseur/SEC-345/wiki/Module-1)
 # Activity Instructions
 Break into five groups of four. Assign someone in the group to take notes throughout the conversation. **These will be turned in for credit- make sure everyone's name is on the submission.** For ten minutes, discuss what you think Information Assurance is. Come up to the whiteboard and write one or two words you associate with Information Assurance. 
 
