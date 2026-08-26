@@ -36,7 +36,7 @@
 * This infographic to the depicts the break down of tangible vs. intangible assets.
   * A shift from traditional industries to a focus on data and information.
   * So if information is becoming more digital, higher in value, and it’s our job to protect it… what do we do?
-~~~~~~ Information Assurance ~~~~~~
+~ Information Assurance ~
 
 ***
 <img width="558" height="554" alt="{E298DD96-C39F-4CF5-B49C-22B54C3CBC2E}" src="https://github.com/user-attachments/assets/8464fdd6-8209-4e1a-9d5f-1aff596d870f" />
