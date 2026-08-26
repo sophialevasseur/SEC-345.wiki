@@ -1,3 +1,4 @@
+### [Module 1](https://github.com/sophialevasseur/SEC-345/wiki/Module-1)
 # What is Information Assurance?
 ### We are going to break into five groups of four. Discuss what you think Information Assurance is. When we come back together as a group, be prepared to share one or two words with the class. 
 * Information assurance is the measures and defense of information and info systems by ensuring their availability, integrity, authentication, confidentiality, and non-repudiation
