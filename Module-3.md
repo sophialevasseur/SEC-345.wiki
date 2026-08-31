@@ -1,4 +1,4 @@
-# TOPIC
+# Decision Quality & Bias
 
 ## Class Activities
 * [-](-)
