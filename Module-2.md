@@ -1,7 +1,7 @@
 # TOPIC
 
 ## Class Activities
-* [Class Activity 2-1: Cybersecurity Ripple Effect Simulation](-)
+* [Class Activity 2-1: Cybersecurity Ripple Effect Simulation](https://github.com/sophialevasseur/SEC-345/wiki/Class-Activity-2%E2%80%901/_edit)
 
 ## Readings
 * [-](url)
