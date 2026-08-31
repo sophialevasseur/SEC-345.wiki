@@ -1,7 +1,7 @@
 # TOPIC
 
 ## Class Activities
-* [-](-)
+* [Class Activity 2-1: Cybersecurity Ripple Effect Simulation](-)
 * [-](url)
 * [-](url)
 
@@ -9,6 +9,6 @@
 * [-](url)
 
 ## Labs & Assignments
-* [text](url)
-* [text](url)
+* [Assignment 2-1: Understanding Information Security and the Information Age](url)
+* [Assignment 2-2: Exploring the Impact of Information Assurance on Society](url)
 * [text](url)
