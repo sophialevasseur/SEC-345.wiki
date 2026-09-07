@@ -1,14 +1,7 @@
 # Decision Quality & Bias
 
 ## Class Activities
-* [-](-)
-* [-](url)
-* [-](url)
-
-## Readings
-* [-](url)
+* [Class Activity 3-1: Decisions, Decisions](-)
 
 ## Labs & Assignments
-* [text](url)
-* [text](url)
-* [text](url)
+* [Assignment 3-1: Can we Trust the Numbers?](url)
