@@ -19,7 +19,12 @@ Steps
 2. During the lecture, we will go through the elements of a quality decision together.
 
 3. Record what you might do differently now that you have learned about the decision-making process.
-
+ * What process would you take (major steps)? 
+      * 
+      * 
+   * What are the key considerations?
+      * Any viruses or malware that could be present
+   * What about potential biases?
 # Good decision or Bad decision
 * Bad decision bc you don't have anyone to monitor the central management.
 
